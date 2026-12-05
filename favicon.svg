@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Thagavin S M monogram">
+  <rect width="64" height="64" rx="14" fill="#0d1015"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#3b82f6" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M16 20h32v5.5H35v22.5h-6V25.5H16V20z" fill="#edf0f5"/>
+  <circle cx="46" cy="44" r="3.5" fill="#3b82f6"/>
+</svg>
