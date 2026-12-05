@@ -45,9 +45,9 @@ window.PORTFOLIO_DATA = {
   },
 
   contact: {
-    // Populate with real details when ready. Empty values remain hidden in the UI.
     email: "sthagvin20008@gmail.com",
-    github: "https://github.com/ThagavinSM-coder", 
+    phone: "+918778610418",
+    github: "https://github.com/ThagavinSM-coder",
     linkedin: ""
   },
 

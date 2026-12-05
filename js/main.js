@@ -639,6 +639,24 @@
       });
       actions.appendChild(copyBtn);
     }
+    if (isValidValue(data.contact.phone)) {
+    configuredCount += 1;
+
+    var phoneBtn = el(
+        "a",
+        "btn btn-secondary",
+        data.contact.phone
+    );
+
+    phoneBtn.href = "tel:" +
+        data.contact.phone.replace(/[\s()-]/g, "");
+
+    phoneBtn.prepend(
+        createSvgIcon("M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72l.7 3.5a2 2 0 0 1-.57 2.11L8 10.59a16 16 0 0 0 6 6l1.26-1.24a2 2 0 0 1 2.11-.57l3.5.7A2 2 0 0 1 22 16.92z")
+    );
+
+    actions.appendChild(phoneBtn);
+    }
 
     if (isSafeHttpUrl(data.contact.github)) {
       configuredCount += 1;
