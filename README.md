@@ -1,3 +1,4 @@
+**Kanish Kumar V (CSA1005 - Software Engineering)**
 # Personal Portfolio — Thagavin S M
 
 A lightweight, dependency-free personal portfolio built with semantic HTML5, modern CSS3, and vanilla JavaScript. All editable content is centralized in `js/data.js`.
